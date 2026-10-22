@@ -1,0 +1,2 @@
+module.exports={content:["./app/**/*.js","./components/**/*.js"],theme:{extend:{colors:{ink:"#0b0806",leaf:"#8f1748",gold:"#f2c46d",blush:"#2d160f",cream:"#fff0b8",mist:"#ead6b6",barbie:"#b87333",pearl:"#fffdfd",rose:"#8f1748"},
+fontFamily:{serif:["var(--f-serif)","serif"],sans:["var(--f-sans)","sans-serif"],arabic:["var(--f-ar)","serif"],display:["var(--f-display)","serif"],script:["var(--f-script)","cursive"]}}},plugins:[]};
