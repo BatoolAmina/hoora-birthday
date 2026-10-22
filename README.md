@@ -2,8 +2,8 @@
 Run: `npm install && npm run dev` — check: `npm run build && npm start`.
 
 Add your media (nothing is invented; empty slots show labelled placeholders):
-- Photos: public/media/photos/photo-1.jpg … photo-6.jpg
-- Videos: public/media/videos/video-1.mp4, video-2.mp4
+- Photos: public/media/photos/photo-1.jpg … photo-12.jpg
+- Videos: public/media/videos/video-1.mp4, video-2.mp4, ...
 - Music: public/audio/birthday.mp3 (use a file you have the licence for)
 - Duas: the supplied Arabic duas and Roman Urdu prayers are in `lib/content.js`.
 
